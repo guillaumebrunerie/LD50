@@ -1,0 +1,14 @@
+Valtio
+======
+
+Wrap states with 'proxy'.
+Use 'useSnapshot' to read state during render, otherwise it won’t be reactive.
+Use the proxy to modify state, otherwise it crashes.
+
+
+MobX
+====
+
+Wrap states with 'observable'.
+Wrap components with 'observer'.
+Wrap actions with 'actions'.

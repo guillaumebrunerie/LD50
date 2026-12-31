@@ -1,0 +1,123 @@
+{
+	"frames": {
+		"Bird_Medium_FlyingLoop_000": {
+			"filename": "Bird_Medium_FlyingLoop_000",
+			"frame": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_001": {
+			"filename": "Bird_Medium_FlyingLoop_001",
+			"frame": { "x": 0, "y": 201, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_002": {
+			"filename": "Bird_Medium_FlyingLoop_002",
+			"frame": { "x": 201, "y": 0, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_003": {
+			"filename": "Bird_Medium_FlyingLoop_003",
+			"frame": { "x": 201, "y": 201, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_004": {
+			"filename": "Bird_Medium_FlyingLoop_004",
+			"frame": { "x": 0, "y": 402, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_005": {
+			"filename": "Bird_Medium_FlyingLoop_005",
+			"frame": { "x": 201, "y": 402, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_006": {
+			"filename": "Bird_Medium_FlyingLoop_006",
+			"frame": { "x": 402, "y": 0, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_007": {
+			"filename": "Bird_Medium_FlyingLoop_007",
+			"frame": { "x": 402, "y": 201, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_008": {
+			"filename": "Bird_Medium_FlyingLoop_008",
+			"frame": { "x": 402, "y": 402, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_009": {
+			"filename": "Bird_Medium_FlyingLoop_009",
+			"frame": { "x": 0, "y": 603, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_010": {
+			"filename": "Bird_Medium_FlyingLoop_010",
+			"frame": { "x": 201, "y": 603, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		},
+		"Bird_Medium_FlyingLoop_011": {
+			"filename": "Bird_Medium_FlyingLoop_011",
+			"frame": { "x": 402, "y": 603, "w": 200, "h": 200 },
+			"rotated": false,
+			"trimmed": false,
+			"spriteSourceSize": { "x": 0, "y": 0, "w": 200, "h": 200 },
+			"sourceSize": { "w": 200, "h": 200 }
+		}
+	},
+	"meta": {
+		"app": "https://www.leshylabs.com/apps/sstool/",
+		"version": "Leshy SpriteSheet Tool v0.8.4",
+		"image": "BirdFlyingLoopMedium.png",
+		"size": { "w": 602, "h": 803 },
+		"scale": 1
+	},
+	"animations": {
+		"animation": [
+			"Bird_Medium_FlyingLoop_000",
+			"Bird_Medium_FlyingLoop_001",
+			"Bird_Medium_FlyingLoop_002",
+			"Bird_Medium_FlyingLoop_003",
+			"Bird_Medium_FlyingLoop_004",
+			"Bird_Medium_FlyingLoop_005",
+			"Bird_Medium_FlyingLoop_006",
+			"Bird_Medium_FlyingLoop_007",
+			"Bird_Medium_FlyingLoop_008",
+			"Bird_Medium_FlyingLoop_009",
+			"Bird_Medium_FlyingLoop_010",
+			"Bird_Medium_FlyingLoop_011"
+		]
+	}
+}

@@ -1,0 +1,98 @@
+module.exports = {
+	root: true,
+	env: { browser: true, es2020: true },
+	extends: [
+		"eslint:recommended",
+		"plugin:import/recommended",
+		"plugin:import/typescript",
+		"plugin:react/recommended",
+		"plugin:react-hooks/recommended",
+		"plugin:@typescript-eslint/recommended",
+		"plugin:@typescript-eslint/strict-type-checked",
+		"plugin:@typescript-eslint/stylistic-type-checked",
+	],
+	ignorePatterns: ["dist", ".eslintrc.cjs", "vite.config.ts"],
+	parser: "@typescript-eslint/parser",
+	parserOptions: {
+		ecmaFeatures: {
+			jsx: true,
+		},
+		ecmaVersion: 12,
+		sourceType: "module",
+		project: ["tsconfig.json", "tsconfig.node.json"],
+		tsconfigRootDir: ".",
+	},
+	plugins: ["react-refresh", "react", "import", "@typescript-eslint"],
+	settings: {
+		react: {
+			version: "detect",
+		},
+	},
+	rules: {
+		"react-refresh/only-export-components": ["warn"],
+
+		"array-bracket-newline": ["warn", "consistent"],
+		"array-bracket-spacing": "warn",
+		"array-callback-return": "warn",
+		curly: ["warn", "multi-line"],
+		indent: [
+			"warn",
+			"tab",
+			{ SwitchCase: 1, CallExpression: { arguments: 1 } },
+		],
+		"no-debugger": "warn",
+		"no-unneeded-ternary": "warn",
+		"no-unused-vars": ["off"],
+		"prefer-const": ["warn", { destructuring: "all" }],
+		//"no-warning-comments": ["warn"], // TODO: to enable
+
+		"react/display-name": "off",
+		"react/prop-types": "off",
+		"react/react-in-jsx-scope": "off",
+
+		"react-hooks/exhaustive-deps": "error",
+		"react-hooks/rules-of-hooks": "error",
+
+		"import/named": "error",
+		"import/no-duplicates": ["warn", { "prefer-inline": true }],
+		"import/no-named-as-default": "off",
+		"import/no-unused-modules": [1, { unusedExports: true }], // Not always working, see https://github.com/import-js/eslint-plugin-import/issues/2688
+		"import/no-cycle": "warn",
+
+		// "compat/compat": "warn",
+
+		"@typescript-eslint/consistent-type-definitions": "off",
+		"@typescript-eslint/dot-notation": "off",
+		"@typescript-eslint/non-nullable-type-assertion-style": "off",
+		"@typescript-eslint/no-confusing-void-expression": [
+			"warn",
+			{ ignoreArrowShorthand: true },
+		],
+		"@typescript-eslint/no-dynamic-delete": "off",
+		"@typescript-eslint/no-empty-function": "off",
+		"@typescript-eslint/no-empty-interface": "off",
+		"@typescript-eslint/no-extraneous-class": [
+			"warn",
+			{ allowEmpty: true },
+		],
+		"@typescript-eslint/no-invalid-void-type": "off",
+		"@typescript-eslint/no-misused-promises": [
+			"warn",
+			{ checksVoidReturn: { arguments: false } },
+		],
+		"@typescript-eslint/no-unused-vars": [
+			"warn",
+			{ argsIgnorePattern: "^_" },
+		],
+		"@typescript-eslint/prefer-nullish-coalescing": "off",
+
+		"@typescript-eslint/consistent-indexed-object-style": "off", // TODO: enable?
+		"@typescript-eslint/no-unnecessary-condition": "off", // TODO: enable when noUncheckedIndexedAccess will be enabled
+		"@typescript-eslint/no-unsafe-argument": "off", // TODO: enable
+		"@typescript-eslint/no-unsafe-assignment": "off", // TODO: enable
+		"@typescript-eslint/no-unsafe-call": "off", // TODO: enable
+		"@typescript-eslint/no-unsafe-member-access": "off", // TODO: enable
+		"@typescript-eslint/no-unsafe-return": "off", // TODO: enable
+		"@typescript-eslint/restrict-template-expressions": "off", // TODO: Reasonable, but too many errors for now
+	},
+};
