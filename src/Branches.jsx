@@ -88,7 +88,7 @@ export const BranchesAttached = ({branches, breakBranch}) => {
 		<Branch
 			key={branch.id}
 			branch={branch}
-			onClick={breakBranch(branch)}
+			onClick={breakBranch(branch.id)}
 		/>
 	));
 }
@@ -185,23 +185,28 @@ export const useBranches = ({angle, scareBirds, scareBeaver, dropBeeHive}) => {
 		}));
 	});
 
-	const breakBranch = branch => () => {
-		const a = angle * Math.PI/180;
-		const origX = branch.x * (branch.flipX ? -1 : 1);
-		const origY = branch.y;
-		const x = (origX * Math.cos(a) - origY * Math.sin(a)) * (branch.flipX ? -1 : 1);
-		const y = origY * Math.cos(a) + origX * Math.sin(a);
-		const angle1 = branch.angle1 + (branch.flipX ? -1 : 1) * angle;
-		const angle2 = branch.angle2 + (branch.flipX ? -1 : 1) * angle;
+	const breakBranch = id => () => {
+		setBranches(branches => branches.flatMap(branch => {
+			if (branch.id !== id) {
+				return [branch];
+			}
 
-		const branch1 = {...branch, state: 3};
-		const branch2 = {...branch, id: branch.id + 100, x, y, dropping: true, state: 3, angle1, angle2, speed: 40};
+			const a = angle * Math.PI/180;
+			const origX = branch.x * (branch.flipX ? -1 : 1);
+			const origY = branch.y;
+			const x = (origX * Math.cos(a) - origY * Math.sin(a)) * (branch.flipX ? -1 : 1);
+			const y = origY * Math.cos(a) + origX * Math.sin(a);
+			const angle1 = branch.angle1 + (branch.flipX ? -1 : 1) * angle;
+			const angle2 = branch.angle2 + (branch.flipX ? -1 : 1) * angle;
 
-		setBranches(branches.flatMap(b => b === branch ? [branch1, branch2] : [b]))
-		scareBirds(branch.id);
+			// const branch1 = {...branch, state: 3};
+			const branch2 = {...branch, id: branch.id + 100, x, y, dropping: true, state: 3, angle1, angle2, speed: 40};
+			return [branch2];
+		}));
+		scareBirds(id);
 		Sounds.BranchBreaks.play();
 
-		if (branch.id === 2) {
+		if (id === 2) {
 			dropBeeHive();
 		}
 	}

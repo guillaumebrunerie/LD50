@@ -46,115 +46,43 @@ export const TextureData = {
 };
 
 export const AnimationData = {
-	"BranchFall": {
-		infix: "_0",
-		fps: 15,
-		start: 0,
-		end: 7,
-	},
-	"Bird_Big_FlyingLoop": {
-		infix: "_0",
-		fps: 25,
-		start: 0,
-		end: 11,
-	},
-	"Bird_Medium_FlyingLoop": {
-		infix: "_0",
-		fps: 25,
-		start: 0,
-		end: 11,
-	},
-	"Bird_Small_FlyingLoop": {
-		infix: "_0",
-		fps: 25,
-		start: 0,
-		end: 11,
-	},
+	"BranchFall": {fps: 15},
+	"Bird_Big_FlyingLoop": {fps: 25},
+	"Bird_Medium_FlyingLoop": {fps: 25},
+	"Bird_Small_FlyingLoop": {fps: 25},
 	"Bird_Big_Land": {
-		infix: "_0",
 		fps: 25,
 		start: 12,
 		end: 25,
 	},
 	"Bird_Medium_Land": {
-		infix: "_0",
 		fps: 25,
 		start: 12,
 		end: 25,
 	},
 	"Bird_Small_Land": {
-		infix: "_0",
 		fps: 25,
 		start: 12,
 		end: 25,
 	},
-	"BeeHive_Start": {
-		infix: "_0",
-		fps: 20,
-		start: 0,
-		end: 3,
-	},
-	"BeeHive_End": {
-		infix: "_0",
-		fps: 10,
-		start: 0,
-		end: 12,
-	},
-	"Owl_Idle": {
-		infix: "_0",
-		fps: 25,
-		start: 0,
-		end: 6,
-	},
-	"Owl_Howl": {
-		infix: "_0",
-		fps: 15,
-		start: 0,
-		end: 25,
-	},
-	"TheBear_Back": {
-		infix: "_0",
-		fps: 15,
-		start: 0,
-		end: 24,
-	},
-	"TheBear_Front": {
-		infix: "_0",
-		fps: 15,
-		start: 0,
-		end: 24,
-	},
-	"WoodpeckerFlyingLoop": {
-		infix: "_0",
-		fps: 20,
-		start: 0,
-		end: 15,
-	},
-	"WoodpeckerKnockingLoop": {
-		infix: "_0",
-		fps: 20,
-		start: 0,
-		end: 3,
-	},
-	"WoodpeckerKnockingToFlying": {
-		infix: "_0",
-		fps: 30,
-		start: 0,
-		end: 5,
-	},
-	"WoodpeckerLand": {
-		infix: "_0",
-		fps: 30,
-		start: 0,
-		end: 8,
-	},
+	"BeeHive_Start": {fps: 20},
+	"BeeHive_End": {fps: 10},
+	"Owl_Idle": {fps: 25},
+	"Owl_Howl": {fps: 15},
+	"TheBear_Back": {fps: 15},
+	"TheBear_Front": {fps: 15},
+	"WoodpeckerFlyingLoop": {fps: 20},
+	"WoodpeckerKnockingLoop": {fps: 20},
+	"WoodpeckerKnockingToFlying": {fps: 30},
+	"WoodpeckerLand": {fps: 30},
+	"BeeFlyingLoop": {fps: 30},
+	"BeeOnClick": {fps: 10},
+	"BeehiveRespawn": {fps: 20}
 }
 
 export const SoundData = {
 	"Bear": {},
-	"BeaverEatsTree": {
-		volume: 5,
-	},
+	"BeaverEatsTree": {volume: 5},
 	"BeaverEnters": {},
 	"BeaverAteTree": {},
 	"BeaverScared": {},

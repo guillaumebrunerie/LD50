@@ -92,19 +92,40 @@ export const useWoodpecker = ({setSpeed, angle, setAngle}) => {
 	// 	"arriving": {
 	// 		duration: arrivingDuration,
 	// 		next: "knocking",
-	// 		tick: t => {
-	// 			setX(onTreePos.x + t * (beforePos.x - onTreePos.x));
-	// 			setY(onTreePos.y + t * (beforePos.y - onTreePos.y));
-	// 			setWpAngle((1 - t) * angle);
+	// 		tick: (nt, lt, gt) => {
+	// 			setX(onTreePos.x + nt * (beforePos.x - onTreePos.x));
+	// 			setY(onTreePos.y + nt * (beforePos.y - onTreePos.y));
+	// 			setWpAngle((1 - nt) * angle);
 	// 		}
 	// 	},
 	// 	"knocking": {
 	// 		duration: knockingDuration,
 	// 		next: "leaving",
+	// 		tick: (nt, lt, gt) => {
+	// 			setX(onTreePos.x);
+	// 			setY(onTreePos.y);
+	// 			setWpAngle(angle);
+	// 			if (lt > Animations["WoodpeckerLand"].duration) {
+	// 				setAngle(angle => angle - flipped * deltaMS * strength / 1000);
+	// 			}
+	// 		},
+	// 		onStart: () => {
+	// 			Sounds.WoodpeckerKnocking.play();
+	// 		},
+	// 		onEnd: () => {
+	// 			Sounds.WoodpeckerKnocking.stop();
+	// 		}
 	// 	},
 	// 	"leaving": {
 	// 		duration: leavingDuration,
 	// 		next: "hidden",
+	// 		tick: (nt, lt, gt) => {
+	// 			const t = Math.min(1, (timeout + Animations["WoodpeckerKnockingToFlying"].duration) / leavingDuration);
+	// 			setX(afterPos.x + t * (onTreePos.x - afterPos.x));
+	// 			setY(afterPos.y + t * (onTreePos.y - afterPos.y));
+	// 			setWpAngle(t * angle);
+
+	// 		}
 	// 	},
 	// })
 

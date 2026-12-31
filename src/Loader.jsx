@@ -73,11 +73,13 @@ const loadTextures = (callback) => {
 }
 
 const getAnimation = (value) => {
-	const {key, prefix, start, end, fps, loops = 1} = value;
+	const {key, prefix, start = 0, end, fps, loops = 1} = value;
 	const textures = [];
 	const spriteSheet = Textures[key];
-	for (let frame = start; frame <= end; frame++) {
-		textures.push(spriteSheet.get(prefix + `${frame}`.padStart(2, '0')));
+	for (let frame = start; end === undefined || frame <= end; frame++) {
+		const texture = spriteSheet.get(prefix + `${frame}`.padStart(2, '0'));
+		if (!texture) break;
+		textures.push(texture);
 	}
 	const at = (t) => textures[Math.floor(t * fps / 1000) % textures.length];
 	const duration = 1000/fps * textures.length * loops;
@@ -92,7 +94,8 @@ const loadAnimations = () => {
 		})
 	})
 	Object.entries(AnimationData).forEach(([key, value]) => {
-		Animations[key] = getAnimation({key, file: value.file || (key + ".json"), prefix: value.prefix || (key + value.infix), ...value})
+		const infix = value.infix || "_0";
+		Animations[key] = getAnimation({key, file: value.file || (key + ".json"), prefix: value.prefix || (key + infix), ...value})
 	})
 };
 

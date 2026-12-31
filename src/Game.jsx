@@ -5,7 +5,7 @@ import useOnMount from "./hooks/useOnMount";
 import {BranchesDetached, BranchesAttached, useBranches} from "./Branches";
 import {Birds, useBirds} from "./Birds";
 import {Beaver, WoodShavings, useBeaver} from "./Beaver";
-import {BeeHiveAttached, BeeHiveDetached, BearBack, BearFront, useBeeHiveAndBear} from "./BeeHiveAndBear";
+import {BeeHiveAttached, BeeHiveDetached, BearBack, BearFront, Bee, useBeeHiveAndBear} from "./BeeHiveAndBear";
 import {OwlBack, OwlFront, useOwl} from "./Owl";
 import {Stump, TrunkBack, Trunk, TreeFront, useTree} from "./Tree";
 import {Woodpecker, useWoodpecker} from "./Woodpecker";
@@ -87,7 +87,8 @@ const Game = ({x, y, isFirstScreen, isGameOver, gameOver}) => {
 		beeHive,
 		setHiddenBeeHive,
 		dropBeeHive,
-	} = useBeeHiveAndBear({branches, scareAllBirds, scareBeaver, setSpeed, angle, setAngle});
+		regenerateBeeHive,
+	} = useBeeHiveAndBear({branches, scareAllBirds, scareBeaver, setSpeed, angle, setAngle, isGameOver});
 
 	useOnMount(() => {
 		if (isFirstScreen) {
@@ -118,6 +119,7 @@ const Game = ({x, y, isFirstScreen, isGameOver, gameOver}) => {
 			<BranchesDetached branches={branches}/>
 			<WoodShavings beaver={beaver}/>
 			<Beaver beaver={beaver}/>
+			<Bee beeHive={beeHive} regenerateBeeHive={regenerateBeeHive} isGameOver={isGameOver}/>
 		</Container>
 	);
 };
