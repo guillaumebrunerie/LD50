@@ -1,0 +1,22 @@
+{
+  "name": "solid-pixi-js",
+  "version": "0.0.0",
+  "description": "A custom renderer for using PIXI with SolidJS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^4.9.5",
+    "vite": "^4.1.1",
+    "vite-plugin-solid": "^2.5.0"
+  },
+  "dependencies": {
+    "pixi.js": "^7.2.4",
+    "solid-js": "^1.6.10"
+  },
+  "main": "./src/index.tsx"
+}
